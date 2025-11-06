@@ -1,0 +1,17 @@
+npm create vite@latest
+.
+.
+.
+ 
+for node:
+npm init -y
+  
+express 
+npm install express
+npm install cors
+frontend: npm run dev
+
+to run 
+node filename 
+
+
